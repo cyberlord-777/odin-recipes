@@ -1,3 +1,5 @@
 # odin-recipes
 A recipe website
- This is my first project in TOP by the end of this project i would have created my first website and potentially start the first step in building my portfolio
+ This a simple HTML website, specifically a recipie website showcasing some random recipie i can think of at the moment 
+
+ live site:  https://cyberlord-777.github.io/odin-recipes/
